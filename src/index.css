@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #ffb6c1;
+  --color-secondary: #ff69b4;
+  --color-accent: #ff1493;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* App controls scrolling/pages */
+  background-color: #111;
+  color: white;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Custom scrollbar for some sections if needed */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #555;
+  border-radius: 4px;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+}
